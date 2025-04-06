@@ -2,6 +2,8 @@
 
 ## Some helpful scripts:
 
+### Script: getTrace.sh
+
 Have you ever wondered if there is an easy way to track the routing of your messages in MTS? Whether the message originates from SWIFT, UPF (XML SOA), fmt, or the FTR record, it would be beneficial to have a single location where we can view the transaction number, the name of the process, and the routing details.
 This can be achieved using the gettrace script, which combines shell scripts with two simple Java codes.
 
