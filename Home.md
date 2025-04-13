@@ -1,5 +1,10 @@
 # Welcome to the MTS wiki!
 
+
+![image](https://github.com/user-attachments/assets/a5334c35-848a-4f51-bd1b-e6c77c7a46d4)
+
+
+
 ## Some helpful scripts:
 
 ### Script: getTrace.sh
