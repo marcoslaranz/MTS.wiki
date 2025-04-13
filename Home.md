@@ -1,7 +1,8 @@
 # Welcome to the MTS wiki!
 
 
-![image](https://github.com/user-attachments/assets/a5334c35-848a-4f51-bd1b-e6c77c7a46d4)
+![image](https://github.com/user-attachments/assets/ec159a2d-3448-45fb-9797-4ff13957505d)
+
 
 
 
