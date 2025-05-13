@@ -5,7 +5,9 @@
 
 ## Some helpful documents:
 
-[Debugging MTS Java on Linux](debug_mts)
+
+[Debugging MTS Java on Linux](https://github.com/marcoslaranz/blob/main/debug_mts.md)
+
 
 ## Some helpful scripts:
 
