@@ -3,8 +3,9 @@
 
 ![image](https://github.com/user-attachments/assets/ec159a2d-3448-45fb-9797-4ff13957505d)
 
+## Some helpful documents:
 
-
+[Debugging MTS Java on Linux.](debug_mts.md)
 
 ## Some helpful scripts:
 
