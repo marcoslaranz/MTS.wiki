@@ -5,6 +5,7 @@
 
 ## Some helpful documents:
 
+[Read me first](https://github.com/marcoslaranz/MTS/blob/main/README.md)
 
 [Debugging MTS Java on Linux](https://github.com/marcoslaranz/MTS/blob/main/debug_mts.md)
 
