@@ -9,6 +9,11 @@
 
 [Debugging MTS Java on Linux](https://github.com/marcoslaranz/MTS/blob/main/debug_mts.md)
 
+[Using route](https://github.com/marcoslaranz/MTS/blob/main/Route_cfg_How_to_read.md)
+
+[Installing MTS in a VirtualBox](https://github.com/marcoslaranz/MTS/blob/main/Installing_MTS_in_a_VirtualBox_VM.md)
+
+
 
 ## Some helpful scripts:
 
