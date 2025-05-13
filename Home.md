@@ -7,7 +7,7 @@
 
 [Read me first](https://github.com/marcoslaranz/MTS/blob/main/README.md)
 
-[Running MQ as a container](https://github.com/marcoslaranz/MTS/blob/Running_MQ_as_a_container.md)
+[Running MQ as a container](https://github.com/marcoslaranz/MTS/blob/main/Running_MQ_as_a_container.md)
 
 [Debugging MTS Java on Linux](https://github.com/marcoslaranz/MTS/blob/main/debug_mts.md)
 
