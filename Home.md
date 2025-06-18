@@ -5,7 +5,7 @@
 
 #### [Check list](https://github.com/marcoslaranz/MTS/blob/main/checklist.pdf)
 
-![image](https://github.com/marcoslaranz/MTS/blob/main/Adjust%20the%20diagramt.png)
+
 
 ## Some helpful documents:
 
