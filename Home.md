@@ -3,6 +3,9 @@
 ### MTS Trainings
 [Would you like some assistance to embark on your journey?](https://github.com/marcoslaranz/MTS/blob/main/trainings.md)
 
+#### [Check list](https://github.com/marcoslaranz/MTS/blob/main/checklist.md)
+
+
 
 ![image](https://github.com/user-attachments/assets/ec159a2d-3448-45fb-9797-4ff13957505d)
 
