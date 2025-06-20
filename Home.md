@@ -1,9 +1,9 @@
 # Welcome to the MTS wiki!
 
-### MTS Trainings
-[Would you like some assistance to embark on your journey?](https://github.com/marcoslaranz/MTS/blob/main/trainings.md)
+<!-- ### MTS Trainings 
+> [Would you like some assistance to embark on your journey?](https://github.com/marcoslaranz/MTS/blob/main/trainings.md)
 
-#### [Check list](https://github.com/marcoslaranz/MTS/blob/main/checklist.pdf)
+> #### [Check list](https://github.com/marcoslaranz/MTS/blob/main/checklist.pdf) -->
 
 
 ![image](https://github.com/marcoslaranz/MTS/blob/main/Adjust%20the%20diagramt.png)
