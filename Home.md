@@ -12,6 +12,7 @@
 * Automation, creating an AI Agent to generate 'route.cfg'
 You can describe the route you want in chat, and the <span style="color:red">AI Agent</span> will create it for you. This will also create the test plan, which will be executed automatically.
 Your repo will be updated, and MTS will be deployed and restarted. Then the transactions will be submitted and the results collected. As a result, a set of reports will be generated, including a summary of your request.
+* This is a work in progress. I am testing the latest changes, so it isn't as complicated as it sounds. I will publish a link to the code very soon.
 
 ![image](https://github.com/marcoslaranz/MTS/blob/main/Adjust%20the%20diagramt.png)
 
